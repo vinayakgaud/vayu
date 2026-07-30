@@ -2,9 +2,9 @@
 
 > Build the platform once. Build agents forever.
 
-Astra is a production-grade, modular Agent Platform for building autonomous AI systems.
+Vayu is a production-grade, modular Agent Platform for building autonomous AI systems.
 
-Unlike traditional AI applications, Astra separates orchestration, reasoning, memory, workflows, and tool execution into reusable components, allowing multiple intelligent applications to share the same foundation.
+Unlike traditional AI applications, Vayu separates orchestration, reasoning, memory, workflows, and tool execution into reusable components, allowing multiple intelligent applications to share the same foundation.
 
 ---
 
@@ -12,7 +12,7 @@ Unlike traditional AI applications, Astra separates orchestration, reasoning, me
 
 Most AI projects build assistants.
 
-Astra builds the platform behind them.
+Vayu builds the platform behind them.
 
 Applications become configurations of the platform rather than isolated implementations.
 
