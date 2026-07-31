@@ -10,5 +10,11 @@ class Runtime:
     def __init__(self):
         self.planner = Planner()
 
-    def execute(self, goal: Goal) -> str:
-        return self.planner.plan(goal)
+    def execute(self, goal: str):
+      print("4. Runtime Started")
+
+      plan = self.planner.plan(goal)
+
+      print("5. Planner Finished")
+
+      return plan

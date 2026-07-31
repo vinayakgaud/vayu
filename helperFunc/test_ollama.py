@@ -1,15 +1,23 @@
 from ollama import Client
+import time
 
-client = Client(host="http://localhost:11434")
+client = Client()
+
+start = time.time()
 
 response = client.chat(
-    model="qwen3:8b",
+    model="qwen3:4b",
     messages=[
         {
             "role": "user",
-            "content": "Say hello in one sentence."
+            "content": "Reply only with the word OK"
         }
-    ]
+    ],
+    options={
+        "temperature": 0,
+        "num_predict": 5,
+    },
 )
 
+print(time.time() - start)
 print(response["message"]["content"])
