@@ -31,5 +31,9 @@ class StepId:
 @dataclass(frozen=True, slots=True)
 class ObservationId:
     """Unique identifier for an Observation."""
+    value: UUID = field(default_factory=uuid4)
 
+@dataclass(frozen=True, slots=True)
+class GoalId:
+    """Unique identifier for a Goal."""
     value: UUID = field(default_factory=uuid4)
